@@ -1,4 +1,4 @@
-# neuroscience-research-portfolio
+
 # Neuroscience Research Portfolio
 
 Welcome to my neuroscience research portfolio. This repository presents selected academic research projects involving neural signals, brain oscillations, cognitive processes, and electrophysiological data analysis.
