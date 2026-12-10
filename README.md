@@ -7,7 +7,7 @@ My research experience includes working with EEG, MEG, and hippocampal local fie
 
 ## Research Projects
 
-### 1. Working Memory and Non-Invasive Brain Stimulation
+### 1. Working Memory and Non-Invasive Brain Stimulation: MSc. Thesis Project
 **Methods:** EEG, theta-tACS, anodal tDCS, MATLAB, FieldTrip
 
 My Master's thesis investigated the effects of non-invasive brain stimulation on working memory performance and EEG activity. The study involved a 2-back working memory task and compared theta-tACS, anodal tDCS, and sham stimulation conditions.
